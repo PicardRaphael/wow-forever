@@ -1,5 +1,5 @@
 {
-  "game_version": "1.60.1.71037",
+  "game_version": "1.60.1.71091",
   "schema_version": 1,
   "versions": {
     "1.60.1.70009": {
@@ -588,6 +588,47 @@
       "product": "wowf",
       "revised_at": "2026-11-23",
       "revision": 3,
+      "version_prefix": "1.60."
+    },
+    "1.60.1.71091": {
+      "collected_at": "2026-12-09",
+      "data_sha": "0d0e0732be49",
+      "data_sha256": "0d0e0732be498dc0e626bdf1cbdb0a330c430504e2d9b9f8cc3dde14fa19a081",
+      "files": {
+        "_seed_racials.json": "3a7daa39480e86fc4ef0492b03a79471074abf78e67e2d094c1b129ebf7b1f1d",
+        "_seed_spells.json": "49272dc659d468dd340597258ccd2c5659283387d7c4ef77d1566ada7994be0d",
+        "_seed_talents.json": "b1dcf6e696ea5783aa12693466014afe6a05e2ac1c7a82c30c50cf2ed71785eb",
+        "_source_gunba_mage_tree.json": "88ce0b5f2d5e8964ab2d849d356fa87c8d9bcc38586b51e4066aac819e6fd3f0",
+        "character_scaling.json": "243cc5771be357625b79b6f078f127c66aa7cf7ba07496c3214abbc46a43477c",
+        "classes.json": "e9cf0cb5b7da135ca7c649fb37e380b999d0a023f02a44267ddbf956740a91df",
+        "confirmed_changes.json": "c9dbf1f2fc6b005be8841645c91ebd63e193ecf3114bb33581915c3ff1929b7a",
+        "decode_rules.json": "deaf462075a21183d948320db3f85618736f7a80429ea8d1b554cc16fcdf73d4",
+        "dungeons.json": "1f0b18ed3df6f2db8429b066bf1a5b82a009036278b7a986b2d1ecb2d2eef9e3",
+        "leveling.json": "7f49b9c9eff177328d42f8cdb24c7b3d2b32cf06574058f04560786411f53b0a",
+        "mechanics.json": "f6887d36f7201611dcffb07516bbd7fa5afca0678eb72c5ee3b8b5aa20e68d68",
+        "meta.json": "7fae0c615904f2f96dbb7a437f25294cdc635d5aed659453b42819cd5658bea5",
+        "monsters.json": "067fcc24720b512501d3634819dab3af0036ca2f27519750732e9169d641fb2e",
+        "origins.json": "3320f73846383a6c5ca8923fc14f276612a580c83ff8d81c6d55e59b9e68dbc8",
+        "overrides.json": "5c29bebb79af10e82d1ba6d9e9446fff8d80d6597fb662d3bdbb1180f7b78145",
+        "pet_rules.json": "9b9ebb9f1b6e16871688fdb6f1281ed958d579f0aa37516988bb58bd9f8af40f",
+        "pets.json": "749c4c68197836c3e8d2bc403cbc86876a86c47d48676291534157bc43e4a1df",
+        "pvp_items.json": "0837942b265eeed2b65860df7fdd2b2bcb80eba2d70b24e19351dca66558a3a4",
+        "pvp_rules.json": "b0cdc4975276945f9af1eec9d3fa251ad54f0b197ef12cd2a5fd364f2e14fe02",
+        "quest_rewards.json": "10921db0d6d4937f32f1cd51ee0cdf9c7e8c3ad08059cc69c3df3db047463654",
+        "races.json": "c4d21fe0d651ffa102394c0670f9d1e8a21206851631c8d42a7cf3f23a7ceb05",
+        "respec.json": "963fabce9775ca322f77d50865fb1abc12e5a2ed5ad9cd25a9abfe5d426857d9",
+        "revisions.json": "22f174aa96abb4d2704e224765044d876e8a67e746b5bc939e8ac6907fadff82",
+        "sources.json": "c5906316bc35b54f0d17743ca8122cc22293e1ed6cbc453b0c8a0cc9f44c8ef0",
+        "spell_scaling.json": "9f33c2bd00d3e3bf1bd84c31843de5b74e734ac1e8f34df54fa82d7e1b643c09",
+        "spells.json": "de6f29b0de0f68b3ec67601847a81349ed20f37a71119e6686c88a2653e93aa1",
+        "talents.json": "951c3a4611be1f8a137eba790e1a5601c415631b6a743805237c1d2c0e4edc16",
+        "travel.json": "70405edb16ffdaf695509121786cf98ae763c371aede560225ce93a287b0b6b4",
+        "xp_bonuses.json": "361d2e1a3381dc5639eba734b58cf1ec1b9bccbbc0f1d877efc678a0042625ab"
+      },
+      "hotfixes": [],
+      "product": "wowf",
+      "revised_at": "2026-12-09",
+      "revision": 1,
       "version_prefix": "1.60."
     }
   }
