@@ -1,0 +1,1855 @@
+{
+  "a": "1.60.1.71091",
+  "b": "/home/runner/.cache/forever/candidates/1.60.1.71619",
+  "changes": [
+    {
+      "kind": "file",
+      "key": "_seed_spells.json",
+      "change": "removed",
+      "field": null,
+      "old": null,
+      "new": null
+    },
+    {
+      "kind": "file",
+      "key": "_seed_talents.json",
+      "change": "removed",
+      "field": null,
+      "old": null,
+      "new": null
+    },
+    {
+      "kind": "file",
+      "key": "_source_gunba_mage_tree.json",
+      "change": "removed",
+      "field": null,
+      "old": null,
+      "new": null
+    },
+    {
+      "kind": "file",
+      "key": "confirmed_changes.json",
+      "change": "removed",
+      "field": null,
+      "old": null,
+      "new": null
+    },
+    {
+      "kind": "file",
+      "key": "revisions.json",
+      "change": "removed",
+      "field": null,
+      "old": null,
+      "new": null
+    },
+    {
+      "kind": "talent",
+      "key": "arcaneBlast",
+      "change": "modified",
+      "field": "ranks[1]",
+      "old": [
+        30,
+        34,
+        12,
+        100,
+        4,
+        18
+      ],
+      "new": [
+        33,
+        39,
+        12,
+        100,
+        4,
+        18
+      ]
+    },
+    {
+      "kind": "talent",
+      "key": "arcaneBlast",
+      "change": "modified",
+      "field": "tooltip_values[1]",
+      "old": [
+        30,
+        34,
+        12,
+        100,
+        4,
+        18
+      ],
+      "new": [
+        33,
+        39,
+        12,
+        100,
+        4,
+        18
+      ]
+    },
+    {
+      "kind": "talent",
+      "key": "arcaneWrath",
+      "change": "modified",
+      "field": "ranks[1]",
+      "old": [
+        108,
+        132,
+        5
+      ],
+      "new": [
+        129,
+        157,
+        5
+      ]
+    },
+    {
+      "kind": "talent",
+      "key": "arcaneWrath",
+      "change": "modified",
+      "field": "tooltip_values[1]",
+      "old": [
+        108,
+        132,
+        5
+      ],
+      "new": [
+        129,
+        157,
+        5
+      ]
+    },
+    {
+      "kind": "talent",
+      "key": "pyroblast",
+      "change": "modified",
+      "field": "ranks[1]",
+      "old": [
+        95,
+        125,
+        44,
+        12
+      ],
+      "new": [
+        105,
+        139,
+        44,
+        12
+      ]
+    },
+    {
+      "kind": "talent",
+      "key": "pyroblast",
+      "change": "modified",
+      "field": "tooltip_values[1]",
+      "old": [
+        95,
+        125,
+        44,
+        12
+      ],
+      "new": [
+        105,
+        139,
+        44,
+        12
+      ]
+    },
+    {
+      "kind": "talent",
+      "key": "wakeOfFire",
+      "change": "removed",
+      "field": null,
+      "old": null,
+      "new": null
+    },
+    {
+      "kind": "talent",
+      "key": "hotStreak",
+      "change": "removed",
+      "field": null,
+      "old": null,
+      "new": null
+    },
+    {
+      "kind": "talent",
+      "key": "iceBarrier",
+      "change": "modified",
+      "field": "ranks[1]",
+      "old": [
+        431,
+        15,
+        1,
+        5
+      ],
+      "new": [
+        517,
+        15,
+        1,
+        5
+      ]
+    },
+    {
+      "kind": "talent",
+      "key": "iceBarrier",
+      "change": "modified",
+      "field": "tooltip_values[1]",
+      "old": [
+        431,
+        15,
+        1,
+        5
+      ],
+      "new": [
+        517,
+        15,
+        1,
+        5
+      ]
+    },
+    {
+      "kind": "talent",
+      "key": "improvedFireBlast",
+      "change": "added",
+      "field": null,
+      "old": null,
+      "new": null
+    },
+    {
+      "kind": "talent",
+      "key": "heatingUp",
+      "change": "added",
+      "field": null,
+      "old": null,
+      "new": null
+    },
+    {
+      "kind": "spell",
+      "key": "fireball",
+      "change": "modified",
+      "field": "ranks[1].min",
+      "old": 15,
+      "new": 16
+    },
+    {
+      "kind": "spell",
+      "key": "fireball",
+      "change": "modified",
+      "field": "ranks[1].max",
+      "old": 23,
+      "new": 25
+    },
+    {
+      "kind": "spell",
+      "key": "fireball",
+      "change": "modified",
+      "field": "ranks[2].min",
+      "old": 27,
+      "new": 30
+    },
+    {
+      "kind": "spell",
+      "key": "fireball",
+      "change": "modified",
+      "field": "ranks[2].max",
+      "old": 39,
+      "new": 44
+    },
+    {
+      "kind": "spell",
+      "key": "fireball",
+      "change": "modified",
+      "field": "ranks[3].min",
+      "old": 45,
+      "new": 51
+    },
+    {
+      "kind": "spell",
+      "key": "fireball",
+      "change": "modified",
+      "field": "ranks[3].max",
+      "old": 62,
+      "new": 70
+    },
+    {
+      "kind": "spell",
+      "key": "fireball",
+      "change": "modified",
+      "field": "ranks[4].min",
+      "old": 68,
+      "new": 76
+    },
+    {
+      "kind": "spell",
+      "key": "fireball",
+      "change": "modified",
+      "field": "ranks[4].max",
+      "old": 93,
+      "new": 106
+    },
+    {
+      "kind": "spell",
+      "key": "fireball",
+      "change": "modified",
+      "field": "ranks[5].min",
+      "old": 107,
+      "new": 121
+    },
+    {
+      "kind": "spell",
+      "key": "fireball",
+      "change": "modified",
+      "field": "ranks[5].max",
+      "old": 144,
+      "new": 163
+    },
+    {
+      "kind": "spell",
+      "key": "fireball",
+      "change": "modified",
+      "field": "ranks[6].min",
+      "old": 137,
+      "new": 155
+    },
+    {
+      "kind": "spell",
+      "key": "fireball",
+      "change": "modified",
+      "field": "ranks[6].max",
+      "old": 183,
+      "new": 207
+    },
+    {
+      "kind": "spell",
+      "key": "fireball",
+      "change": "modified",
+      "field": "ranks[7].min",
+      "old": 170,
+      "new": 191
+    },
+    {
+      "kind": "spell",
+      "key": "fireball",
+      "change": "modified",
+      "field": "ranks[7].max",
+      "old": 223,
+      "new": 251
+    },
+    {
+      "kind": "spell",
+      "key": "fireball",
+      "change": "modified",
+      "field": "ranks[8].min",
+      "old": 212,
+      "new": 240
+    },
+    {
+      "kind": "spell",
+      "key": "fireball",
+      "change": "modified",
+      "field": "ranks[8].max",
+      "old": 276,
+      "new": 312
+    },
+    {
+      "kind": "spell",
+      "key": "fireball",
+      "change": "modified",
+      "field": "ranks[9].min",
+      "old": 270,
+      "new": 305
+    },
+    {
+      "kind": "spell",
+      "key": "fireball",
+      "change": "modified",
+      "field": "ranks[9].max",
+      "old": 349,
+      "new": 394
+    },
+    {
+      "kind": "spell",
+      "key": "fireball",
+      "change": "modified",
+      "field": "ranks[10].min",
+      "old": 337,
+      "new": 382
+    },
+    {
+      "kind": "spell",
+      "key": "fireball",
+      "change": "modified",
+      "field": "ranks[10].max",
+      "old": 432,
+      "new": 489
+    },
+    {
+      "kind": "spell",
+      "key": "fireball",
+      "change": "modified",
+      "field": "ranks[11].min",
+      "old": 397,
+      "new": 448
+    },
+    {
+      "kind": "spell",
+      "key": "fireball",
+      "change": "modified",
+      "field": "ranks[11].max",
+      "old": 505,
+      "new": 572
+    },
+    {
+      "kind": "spell",
+      "key": "fireball",
+      "change": "modified",
+      "field": "ranks[12].min",
+      "old": 425,
+      "new": 480
+    },
+    {
+      "kind": "spell",
+      "key": "fireball",
+      "change": "modified",
+      "field": "ranks[12].max",
+      "old": 541,
+      "new": 612
+    },
+    {
+      "kind": "spell",
+      "key": "fire_blast",
+      "change": "modified",
+      "field": "ranks[1].min",
+      "old": 27,
+      "new": 30
+    },
+    {
+      "kind": "spell",
+      "key": "fire_blast",
+      "change": "modified",
+      "field": "ranks[1].max",
+      "old": 35,
+      "new": 39
+    },
+    {
+      "kind": "spell",
+      "key": "fire_blast",
+      "change": "modified",
+      "field": "ranks[2].min",
+      "old": 56,
+      "new": 61
+    },
+    {
+      "kind": "spell",
+      "key": "fire_blast",
+      "change": "modified",
+      "field": "ranks[2].max",
+      "old": 70,
+      "new": 76
+    },
+    {
+      "kind": "spell",
+      "key": "fire_blast",
+      "change": "modified",
+      "field": "ranks[3].min",
+      "old": 96,
+      "new": 104
+    },
+    {
+      "kind": "spell",
+      "key": "fire_blast",
+      "change": "modified",
+      "field": "ranks[3].max",
+      "old": 118,
+      "new": 129
+    },
+    {
+      "kind": "spell",
+      "key": "fire_blast",
+      "change": "modified",
+      "field": "ranks[4].min",
+      "old": 156,
+      "new": 171
+    },
+    {
+      "kind": "spell",
+      "key": "fire_blast",
+      "change": "modified",
+      "field": "ranks[4].max",
+      "old": 188,
+      "new": 205
+    },
+    {
+      "kind": "spell",
+      "key": "fire_blast",
+      "change": "modified",
+      "field": "ranks[5].min",
+      "old": 225,
+      "new": 245
+    },
+    {
+      "kind": "spell",
+      "key": "fire_blast",
+      "change": "modified",
+      "field": "ranks[5].max",
+      "old": 269,
+      "new": 293
+    },
+    {
+      "kind": "spell",
+      "key": "fire_blast",
+      "change": "modified",
+      "field": "ranks[6].min",
+      "old": 315,
+      "new": 343
+    },
+    {
+      "kind": "spell",
+      "key": "fire_blast",
+      "change": "modified",
+      "field": "ranks[6].max",
+      "old": 373,
+      "new": 407
+    },
+    {
+      "kind": "spell",
+      "key": "fire_blast",
+      "change": "modified",
+      "field": "ranks[7].min",
+      "old": 415,
+      "new": 453
+    },
+    {
+      "kind": "spell",
+      "key": "fire_blast",
+      "change": "modified",
+      "field": "ranks[7].max",
+      "old": 491,
+      "new": 534
+    },
+    {
+      "kind": "spell",
+      "key": "scorch",
+      "change": "modified",
+      "field": "ranks[1].min",
+      "old": 38,
+      "new": 43
+    },
+    {
+      "kind": "spell",
+      "key": "scorch",
+      "change": "modified",
+      "field": "ranks[1].max",
+      "old": 46,
+      "new": 52
+    },
+    {
+      "kind": "spell",
+      "key": "scorch",
+      "change": "modified",
+      "field": "ranks[2].min",
+      "old": 53,
+      "new": 60
+    },
+    {
+      "kind": "spell",
+      "key": "scorch",
+      "change": "modified",
+      "field": "ranks[2].max",
+      "old": 65,
+      "new": 73
+    },
+    {
+      "kind": "spell",
+      "key": "scorch",
+      "change": "modified",
+      "field": "ranks[3].min",
+      "old": 66,
+      "new": 74
+    },
+    {
+      "kind": "spell",
+      "key": "scorch",
+      "change": "modified",
+      "field": "ranks[3].max",
+      "old": 80,
+      "new": 89
+    },
+    {
+      "kind": "spell",
+      "key": "scorch",
+      "change": "modified",
+      "field": "ranks[4].min",
+      "old": 89,
+      "new": 99
+    },
+    {
+      "kind": "spell",
+      "key": "scorch",
+      "change": "modified",
+      "field": "ranks[4].max",
+      "old": 107,
+      "new": 119
+    },
+    {
+      "kind": "spell",
+      "key": "scorch",
+      "change": "modified",
+      "field": "ranks[5].min",
+      "old": 111,
+      "new": 125
+    },
+    {
+      "kind": "spell",
+      "key": "scorch",
+      "change": "modified",
+      "field": "ranks[5].max",
+      "old": 132,
+      "new": 148
+    },
+    {
+      "kind": "spell",
+      "key": "scorch",
+      "change": "modified",
+      "field": "ranks[6].min",
+      "old": 142,
+      "new": 159
+    },
+    {
+      "kind": "spell",
+      "key": "scorch",
+      "change": "modified",
+      "field": "ranks[6].max",
+      "old": 170,
+      "new": 190
+    },
+    {
+      "kind": "spell",
+      "key": "scorch",
+      "change": "modified",
+      "field": "ranks[7].min",
+      "old": 166,
+      "new": 186
+    },
+    {
+      "kind": "spell",
+      "key": "scorch",
+      "change": "modified",
+      "field": "ranks[7].max",
+      "old": 196,
+      "new": 220
+    },
+    {
+      "kind": "spell",
+      "key": "pyroblast",
+      "change": "modified",
+      "field": "ranks[1].min",
+      "old": 100,
+      "new": 111
+    },
+    {
+      "kind": "spell",
+      "key": "pyroblast",
+      "change": "modified",
+      "field": "ranks[1].max",
+      "old": 132,
+      "new": 147
+    },
+    {
+      "kind": "spell",
+      "key": "pyroblast",
+      "change": "modified",
+      "field": "ranks[2].min",
+      "old": 125,
+      "new": 139
+    },
+    {
+      "kind": "spell",
+      "key": "pyroblast",
+      "change": "modified",
+      "field": "ranks[2].max",
+      "old": 164,
+      "new": 182
+    },
+    {
+      "kind": "spell",
+      "key": "pyroblast",
+      "change": "modified",
+      "field": "ranks[3].min",
+      "old": 178,
+      "new": 198
+    },
+    {
+      "kind": "spell",
+      "key": "pyroblast",
+      "change": "modified",
+      "field": "ranks[3].max",
+      "old": 229,
+      "new": 254
+    },
+    {
+      "kind": "spell",
+      "key": "pyroblast",
+      "change": "modified",
+      "field": "ranks[4].min",
+      "old": 228,
+      "new": 254
+    },
+    {
+      "kind": "spell",
+      "key": "pyroblast",
+      "change": "modified",
+      "field": "ranks[4].max",
+      "old": 291,
+      "new": 323
+    },
+    {
+      "kind": "spell",
+      "key": "pyroblast",
+      "change": "modified",
+      "field": "ranks[5].min",
+      "old": 289,
+      "new": 320
+    },
+    {
+      "kind": "spell",
+      "key": "pyroblast",
+      "change": "modified",
+      "field": "ranks[5].max",
+      "old": 366,
+      "new": 406
+    },
+    {
+      "kind": "spell",
+      "key": "pyroblast",
+      "change": "modified",
+      "field": "ranks[6].min",
+      "old": 365,
+      "new": 405
+    },
+    {
+      "kind": "spell",
+      "key": "pyroblast",
+      "change": "modified",
+      "field": "ranks[6].max",
+      "old": 459,
+      "new": 508
+    },
+    {
+      "kind": "spell",
+      "key": "pyroblast",
+      "change": "modified",
+      "field": "ranks[7].min",
+      "old": 446,
+      "new": 495
+    },
+    {
+      "kind": "spell",
+      "key": "pyroblast",
+      "change": "modified",
+      "field": "ranks[7].max",
+      "old": 557,
+      "new": 619
+    },
+    {
+      "kind": "spell",
+      "key": "pyroblast",
+      "change": "modified",
+      "field": "ranks[8].min",
+      "old": 520,
+      "new": 577
+    },
+    {
+      "kind": "spell",
+      "key": "pyroblast",
+      "change": "modified",
+      "field": "ranks[8].max",
+      "old": 646,
+      "new": 717
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_blast",
+      "change": "modified",
+      "field": "ranks[1].min",
+      "old": 33,
+      "new": 38
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_blast",
+      "change": "modified",
+      "field": "ranks[1].max",
+      "old": 39,
+      "new": 44
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_blast",
+      "change": "modified",
+      "field": "ranks[2].min",
+      "old": 78,
+      "new": 89
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_blast",
+      "change": "modified",
+      "field": "ranks[2].max",
+      "old": 91,
+      "new": 103
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_blast",
+      "change": "modified",
+      "field": "ranks[3].min",
+      "old": 101,
+      "new": 114
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_blast",
+      "change": "modified",
+      "field": "ranks[3].max",
+      "old": 117,
+      "new": 133
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_blast",
+      "change": "modified",
+      "field": "ranks[4].min",
+      "old": 165,
+      "new": 189
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_blast",
+      "change": "modified",
+      "field": "ranks[4].max",
+      "old": 192,
+      "new": 219
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_blast",
+      "change": "modified",
+      "field": "ranks[5].min",
+      "old": 218,
+      "new": 249
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_blast",
+      "change": "modified",
+      "field": "ranks[5].max",
+      "old": 254,
+      "new": 289
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_missiles",
+      "change": "modified",
+      "field": "ranks[1].min",
+      "old": 75,
+      "new": 84
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_missiles",
+      "change": "modified",
+      "field": "ranks[1].max",
+      "old": 75,
+      "new": 84
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_missiles",
+      "change": "modified",
+      "field": "ranks[2].min",
+      "old": 140,
+      "new": 156
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_missiles",
+      "change": "modified",
+      "field": "ranks[2].max",
+      "old": 140,
+      "new": 156
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_missiles",
+      "change": "modified",
+      "field": "ranks[3].min",
+      "old": 245,
+      "new": 275
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_missiles",
+      "change": "modified",
+      "field": "ranks[3].max",
+      "old": 245,
+      "new": 275
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_missiles",
+      "change": "modified",
+      "field": "ranks[4].min",
+      "old": 340,
+      "new": 390
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_missiles",
+      "change": "modified",
+      "field": "ranks[4].max",
+      "old": 340,
+      "new": 390
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_missiles",
+      "change": "modified",
+      "field": "ranks[5].min",
+      "old": 490,
+      "new": 550
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_missiles",
+      "change": "modified",
+      "field": "ranks[5].max",
+      "old": 490,
+      "new": 550
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_missiles",
+      "change": "modified",
+      "field": "ranks[6].min",
+      "old": 665,
+      "new": 755
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_missiles",
+      "change": "modified",
+      "field": "ranks[6].max",
+      "old": 665,
+      "new": 755
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_missiles",
+      "change": "modified",
+      "field": "ranks[7].min",
+      "old": 875,
+      "new": 985
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_missiles",
+      "change": "modified",
+      "field": "ranks[7].max",
+      "old": 875,
+      "new": 985
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_missiles",
+      "change": "modified",
+      "field": "ranks[8].min",
+      "old": 1045,
+      "new": 1180
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_missiles",
+      "change": "modified",
+      "field": "ranks[8].max",
+      "old": 1045,
+      "new": 1180
+    },
+    {
+      "kind": "spell",
+      "key": "frost_blast",
+      "change": "removed",
+      "field": null,
+      "old": null,
+      "new": null
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_wrath",
+      "change": "modified",
+      "field": "ranks[1].min",
+      "old": 121,
+      "new": 144
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_wrath",
+      "change": "modified",
+      "field": "ranks[1].max",
+      "old": 147,
+      "new": 176
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_wrath",
+      "change": "modified",
+      "field": "ranks[2].min",
+      "old": 191,
+      "new": 227
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_wrath",
+      "change": "modified",
+      "field": "ranks[2].max",
+      "old": 234,
+      "new": 278
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_wrath",
+      "change": "modified",
+      "field": "ranks[3].min",
+      "old": 294,
+      "new": 350
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_wrath",
+      "change": "modified",
+      "field": "ranks[3].max",
+      "old": 359,
+      "new": 428
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_wrath",
+      "change": "modified",
+      "field": "ranks[4].min",
+      "old": 406,
+      "new": 483
+    },
+    {
+      "kind": "spell",
+      "key": "arcane_wrath",
+      "change": "modified",
+      "field": "ranks[4].max",
+      "old": 496,
+      "new": 591
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_blast r1",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 32.0,
+      "new": 36.0
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_blast r1",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 0.5,
+      "new": 0.60000002384
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_blast r2",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 78.0,
+      "new": 89.0
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_blast r2",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 0.80000001192,
+      "new": 0.89999997616
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_blast r3",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 101.0,
+      "new": 115.0
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_blast r3",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 1.0,
+      "new": 1.10000002384
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_blast r4",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 168.0,
+      "new": 192.0
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_blast r4",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 1.29999995232,
+      "new": 1.5
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_blast r5",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 236.0,
+      "new": 269.0
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_blast r5",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 1.60000002384,
+      "new": 1.79999995232
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_missiles r1",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 24.0,
+      "new": 27.0
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_missiles r2",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 34.0,
+      "new": 38.0
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_missiles r3",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 47.0,
+      "new": 53.0
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_missiles r3",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 0.40000000596,
+      "new": 0.5
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_missiles r4",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 66.0,
+      "new": 75.0
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_missiles r4",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 0.60000002384,
+      "new": 0.69999998808
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_missiles r5",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 95.0,
+      "new": 107.0
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_missiles r5",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 0.69999998808,
+      "new": 0.80000001192
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_missiles r6",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 130.0,
+      "new": 147.0
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_missiles r6",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 0.80000001192,
+      "new": 0.89999997616
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_missiles r7",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 171.0,
+      "new": 193.0
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_missiles r7",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 0.89999997616,
+      "new": 1.0
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_missiles r8",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 209.0,
+      "new": 236.0
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_missiles r8",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 1.0,
+      "new": 1.10000002384
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_wrath r1",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 120.0,
+      "new": 143.0
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_wrath r1",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 1.39999997616,
+      "new": 1.70000004768
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_wrath r2",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 187.0,
+      "new": 223.0
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_wrath r2",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 2.29999995232,
+      "new": 2.70000004768
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_wrath r3",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 300.0,
+      "new": 357.0
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_wrath r3",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 2.40000009537,
+      "new": 2.90000009537
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_wrath r4",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 451.0,
+      "new": 537.0
+    },
+    {
+      "kind": "scaling",
+      "key": "arcane_wrath r4",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 3.0,
+      "new": 3.59999990463
+    },
+    {
+      "kind": "scaling",
+      "key": "fire_blast r1",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 28.0,
+      "new": 31.0
+    },
+    {
+      "kind": "scaling",
+      "key": "fire_blast r1",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 0.60000002384,
+      "new": 0.69999998808
+    },
+    {
+      "kind": "scaling",
+      "key": "fire_blast r2",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 58.0,
+      "new": 63.0
+    },
+    {
+      "kind": "scaling",
+      "key": "fire_blast r2",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 1.0,
+      "new": 1.10000002384
+    },
+    {
+      "kind": "scaling",
+      "key": "fire_blast r3",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 100.0,
+      "new": 109.0
+    },
+    {
+      "kind": "scaling",
+      "key": "fire_blast r3",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 1.39999997616,
+      "new": 1.5
+    },
+    {
+      "kind": "scaling",
+      "key": "fire_blast r4",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 163.0,
+      "new": 178.0
+    },
+    {
+      "kind": "scaling",
+      "key": "fire_blast r4",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 1.79999995232,
+      "new": 2.0
+    },
+    {
+      "kind": "scaling",
+      "key": "fire_blast r5",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 236.0,
+      "new": 257.0
+    },
+    {
+      "kind": "scaling",
+      "key": "fire_blast r5",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 2.20000004768,
+      "new": 2.40000009537
+    },
+    {
+      "kind": "scaling",
+      "key": "fire_blast r6",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 331.0,
+      "new": 361.0
+    },
+    {
+      "kind": "scaling",
+      "key": "fire_blast r6",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 2.59999990463,
+      "new": 2.79999995232
+    },
+    {
+      "kind": "scaling",
+      "key": "fire_blast r7",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 438.0,
+      "new": 477.0
+    },
+    {
+      "kind": "scaling",
+      "key": "fire_blast r7",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 3.0,
+      "new": 3.29999995232
+    },
+    {
+      "kind": "scaling",
+      "key": "fireball r1",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 18.0,
+      "new": 20.0
+    },
+    {
+      "kind": "scaling",
+      "key": "fireball r2",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 32.0,
+      "new": 36.0
+    },
+    {
+      "kind": "scaling",
+      "key": "fireball r3",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 51.0,
+      "new": 58.0
+    },
+    {
+      "kind": "scaling",
+      "key": "fireball r3",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 0.60000002384,
+      "new": 0.69999998808
+    },
+    {
+      "kind": "scaling",
+      "key": "fireball r4",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 77.0,
+      "new": 87.0
+    },
+    {
+      "kind": "scaling",
+      "key": "fireball r4",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 0.89999997616,
+      "new": 1.0
+    },
+    {
+      "kind": "scaling",
+      "key": "fireball r5",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 120.0,
+      "new": 136.0
+    },
+    {
+      "kind": "scaling",
+      "key": "fireball r5",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 1.39999997616,
+      "new": 1.60000002384
+    },
+    {
+      "kind": "scaling",
+      "key": "fireball r6",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 153.0,
+      "new": 173.0
+    },
+    {
+      "kind": "scaling",
+      "key": "fireball r6",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 1.79999995232,
+      "new": 2.0
+    },
+    {
+      "kind": "scaling",
+      "key": "fireball r7",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 187.0,
+      "new": 211.0
+    },
+    {
+      "kind": "scaling",
+      "key": "fireball r7",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 2.29999995232,
+      "new": 2.59999990463
+    },
+    {
+      "kind": "scaling",
+      "key": "fireball r8",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 235.0,
+      "new": 266.0
+    },
+    {
+      "kind": "scaling",
+      "key": "fireball r8",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 2.20000004768,
+      "new": 2.5
+    },
+    {
+      "kind": "scaling",
+      "key": "fireball r9",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 300.0,
+      "new": 339.0
+    },
+    {
+      "kind": "scaling",
+      "key": "fireball r9",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 2.40000009537,
+      "new": 2.70000004768
+    },
+    {
+      "kind": "scaling",
+      "key": "fireball r10",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 374.0,
+      "new": 423.0
+    },
+    {
+      "kind": "scaling",
+      "key": "fireball r10",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 2.70000004768,
+      "new": 3.09999990463
+    },
+    {
+      "kind": "scaling",
+      "key": "fireball r11",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 451.0,
+      "new": 510.0
+    },
+    {
+      "kind": "scaling",
+      "key": "fireball r11",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 3.0,
+      "new": 3.40000009537
+    },
+    {
+      "kind": "scaling",
+      "key": "fireball r12",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 483.0,
+      "new": 546.0
+    },
+    {
+      "kind": "scaling",
+      "key": "fireball r12",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 3.0,
+      "new": 3.40000009537
+    },
+    {
+      "kind": "scaling",
+      "key": "pyroblast r1",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 110.0,
+      "new": 122.0
+    },
+    {
+      "kind": "scaling",
+      "key": "pyroblast r1",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 1.5,
+      "new": 1.70000004768
+    },
+    {
+      "kind": "scaling",
+      "key": "pyroblast r2",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 134.0,
+      "new": 149.0
+    },
+    {
+      "kind": "scaling",
+      "key": "pyroblast r2",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 1.70000004768,
+      "new": 1.89999997616
+    },
+    {
+      "kind": "scaling",
+      "key": "pyroblast r3",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 191.0,
+      "new": 212.0
+    },
+    {
+      "kind": "scaling",
+      "key": "pyroblast r3",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 2.09999990463,
+      "new": 2.29999995232
+    },
+    {
+      "kind": "scaling",
+      "key": "pyroblast r4",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 245.0,
+      "new": 272.0
+    },
+    {
+      "kind": "scaling",
+      "key": "pyroblast r4",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 2.40000009537,
+      "new": 2.70000004768
+    },
+    {
+      "kind": "scaling",
+      "key": "pyroblast r5",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 311.0,
+      "new": 345.0
+    },
+    {
+      "kind": "scaling",
+      "key": "pyroblast r5",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 2.70000004768,
+      "new": 3.0
+    },
+    {
+      "kind": "scaling",
+      "key": "pyroblast r6",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 394.0,
+      "new": 437.0
+    },
+    {
+      "kind": "scaling",
+      "key": "pyroblast r6",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 3.0,
+      "new": 3.29999995232
+    },
+    {
+      "kind": "scaling",
+      "key": "pyroblast r7",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 481.0,
+      "new": 534.0
+    },
+    {
+      "kind": "scaling",
+      "key": "pyroblast r7",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 3.40000009537,
+      "new": 3.79999995232
+    },
+    {
+      "kind": "scaling",
+      "key": "pyroblast r8",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 583.0,
+      "new": 647.0
+    },
+    {
+      "kind": "scaling",
+      "key": "pyroblast r8",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 4.59999990463,
+      "new": 5.09999990463
+    },
+    {
+      "kind": "scaling",
+      "key": "scorch r1",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 39.0,
+      "new": 44.0
+    },
+    {
+      "kind": "scaling",
+      "key": "scorch r1",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 0.80000001192,
+      "new": 0.89999997616
+    },
+    {
+      "kind": "scaling",
+      "key": "scorch r2",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 55.0,
+      "new": 62.0
+    },
+    {
+      "kind": "scaling",
+      "key": "scorch r2",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 1.0,
+      "new": 1.10000002384
+    },
+    {
+      "kind": "scaling",
+      "key": "scorch r3",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 69.0,
+      "new": 77.0
+    },
+    {
+      "kind": "scaling",
+      "key": "scorch r3",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 1.0,
+      "new": 1.10000002384
+    },
+    {
+      "kind": "scaling",
+      "key": "scorch r4",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 93.0,
+      "new": 104.0
+    },
+    {
+      "kind": "scaling",
+      "key": "scorch r4",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 1.20000004768,
+      "new": 1.29999995232
+    },
+    {
+      "kind": "scaling",
+      "key": "scorch r5",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 116.0,
+      "new": 130.0
+    },
+    {
+      "kind": "scaling",
+      "key": "scorch r5",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 1.39999997616,
+      "new": 1.60000002384
+    },
+    {
+      "kind": "scaling",
+      "key": "scorch r6",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 150.0,
+      "new": 168.0
+    },
+    {
+      "kind": "scaling",
+      "key": "scorch r6",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 1.5,
+      "new": 1.70000004768
+    },
+    {
+      "kind": "scaling",
+      "key": "scorch r7",
+      "change": "modified",
+      "field": "composant 0 base_points",
+      "old": 178.0,
+      "new": 199.0
+    },
+    {
+      "kind": "scaling",
+      "key": "scorch r7",
+      "change": "modified",
+      "field": "composant 0 points_per_level",
+      "old": 1.70000004768,
+      "new": 1.89999997616
+    }
+  ],
+  "counts": {
+    "talent": 12,
+    "spell": 103,
+    "file": 5,
+    "scaling": 98
+  },
+  "provenance": {
+    "game_version": "1.60.1.71619",
+    "data_sha": "912e4b9428d3",
+    "data_revision": 1,
+    "generated_at": "2026-12-26T12:59:02Z",
+    "freshness": "unknown",
+    "certainty": "suppose",
+    "assumptions": [
+      "fraîcheur jamais vérifiée (lancer `forever status`)",
+      "1.60.1.71619 : version candidate non installée (/home/runner/.cache/forever/candidates/1.60.1.71619)",
+      "1.60.1.71619 : fichiers hérités d'une version antérieure (_seed_racials.json, character_scaling.json, classes.json, decode_rules.json, leveling.json, mechanics.json, meta.json, monsters.json, origins.json, overrides.json, pet_rules.json, pets.json, pvp_items.json, pvp_rules.json, quest_rewards.json, races.json, respec.json, xp_bonuses.json)",
+      "comparaison 1.60.1.71091 (données 0d0e0732be49) -> /home/runner/.cache/forever/candidates/1.60.1.71619 (données 912e4b9428d3)"
+    ],
+    "registry_coverage": "80/152"
+  }
+}
